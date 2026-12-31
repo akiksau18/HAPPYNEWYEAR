@@ -89,7 +89,7 @@ function App() {
             <h2>A special surprise awaits.</h2>
 
             <p className="card-description">
-              Someone has a special New Year wish for you.
+              Akik has a special New Year wish for you.
               Are you ready to discover it?
             </p>
 
