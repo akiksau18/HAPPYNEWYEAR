@@ -8,6 +8,7 @@ function App() {
   const name = params.get("to")?.trim() || "YOU";
 
   const message =
+    params.get("message")?.trim() ||
     "Wishing you a year filled with happiness, success, love and unforgettable memories. May 2027 bring you everything you deserve! ❤️";
 
   const [revealed, setRevealed] = useState(false);
